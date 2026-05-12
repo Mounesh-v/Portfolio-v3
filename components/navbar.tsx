@@ -26,13 +26,13 @@ export function Navbar() {
       transition={{ duration: 0.5 }}
       className="fixed top-0 w-full bg-background/80 backdrop-blur-md border-b border-border z-50"
     >
-      <div className="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div className="w-full px-6 py-4 flex items-center justify-between">
         {/* Logo */}
         <motion.div
           whileHover={{ scale: 1.05 }}
-          className="text-2xl font-bold text-foreground"
+          className="text-2xl font-bold text-blue-400"
         >
-          M<span className="text-accent">.</span>V
+          M.V
         </motion.div>
 
         {/* Desktop Navigation */}

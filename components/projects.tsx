@@ -1,44 +1,97 @@
-'use client'
+"use client";
 
-import { motion } from 'framer-motion'
-import { Badge } from '@/components/ui/badge'
-import { Button } from '@/components/ui/button'
-import { ExternalLink, Github } from 'lucide-react'
+import { motion } from "framer-motion";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { ExternalLink, Github } from "lucide-react";
 
 export function Projects() {
   const projects = [
     {
-      title: 'AI-Powered Skincare Clinic Platform',
+      title: "AI-Powered MERN E-Commerce Platform",
       description:
-        'A comprehensive MERN application for skincare clinics with AI-driven recommendations, appointment scheduling, and secure payment integration. Features role-based access control for admins and users.',
-      tags: ['React', 'Node.js', 'MongoDB', 'Express', 'JWT', 'Cloudinary', 'AI APIs'],
-      features: [
-        'AI-powered skincare recommendations',
-        'JWT authentication with RBAC',
-        'Cloudinary media integration',
-        'REST API design',
-        'Responsive UI',
+        "A production-oriented full-stack MERN E-Commerce application with AI-powered semantic product search, Stripe payment integration, vector similarity search using Pinecone, and scalable backend architecture. Features secure authentication, intelligent product discovery, and role-based admin management.",
+
+      tags: [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "JWT",
+        "Stripe",
+        "Pinecone",
+        "Cloudinary",
+        "AI APIs",
+        "Tailwind CSS",
       ],
-      link: '#',
-      github: '#',
+
+      features: [
+        "AI-powered semantic product search",
+        "JWT authentication with RBAC",
+        "Stripe payment integration",
+        "Pinecone vector similarity search",
+        "Cloudinary media integration",
+        "Product & order management",
+        "Responsive UI",
+      ],
+
+      link: "https://e-commarce-xi.vercel.app/",
+      github: "https://github.com/Mounesh-v/E-Commarce",
     },
     {
-      title: 'AI-Powered E-commerce Platform',
+      title: "PixelVault",
       description:
-        'A full-featured e-commerce platform with AI product recommendations, shopping cart, order management, and admin dashboard. Payment processing and inventory management built with production-ready architecture.',
-      tags: ['MERN', 'AI', 'Payment Gateway', 'Admin Dashboard', 'Real-time Updates'],
-      features: [
-        'AI product recommendations',
-        'Shopping cart and checkout',
-        'Order tracking system',
-        'Admin dashboard',
-        'Payment processing',
+        "A modern image discovery platform built using React.js and Tailwind CSS with secure authentication and authorization. The application integrates Pixabay API for fetching high-quality images and allows users to like, share, and download images seamlessly across multiple platforms.",
+
+      tags: [
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Pixabay API",
+        "REST API",
       ],
-      status: 'Under Development',
-      link: '#',
-      github: '#',
+
+      features: [
+        "Pixabay API image search integration",
+        "JWT authentication & authorization",
+        "Image like & save functionality",
+        "Profile-based liked image storage",
+        "Multi-platform image sharing",
+        "Image download support",
+        "Responsive modern UI",
+      ],
+
+      link: "https://image-finder-frontend.vercel.app/",
+      github: "https://github.com/Mounesh-v/image-Finder-frontend",
+      github: "https://github.com/Mounesh-v/image-Finder-backend",
     },
-  ]
+    {
+      title: "AI-Powered Skincare Clinic Platform",
+      description:
+        "A comprehensive MERN application for skincare clinics with AI-driven recommendations, appointment scheduling, and secure payment integration. Features role-based access control for admins and users.",
+      tags: [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "JWT",
+        "Cloudinary",
+        "AI APIs",
+      ],
+      features: [
+        "AI-powered skincare recommendations",
+        "JWT authentication with RBAC",
+        "Cloudinary media integration",
+        "REST API design",
+        "Responsive UI",
+      ],
+      link: "https://skincare-ai-tawny.vercel.app/",
+      github: "https://github.com/Mounesh-v/skincare-clinic-ai",
+    },
+  ];
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -48,7 +101,7 @@ export function Projects() {
         staggerChildren: 0.2,
       },
     },
-  }
+  };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -57,7 +110,7 @@ export function Projects() {
       y: 0,
       transition: { duration: 0.8 },
     },
-  }
+  };
 
   return (
     <section id="projects" className="py-20 md:py-32">
@@ -66,7 +119,7 @@ export function Projects() {
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, margin: '-100px' }}
+          viewport={{ once: true, margin: "-100px" }}
         >
           {/* Section Title */}
           <motion.div variants={itemVariants} className="mb-12">
@@ -176,5 +229,5 @@ export function Projects() {
         </motion.div>
       </div>
     </section>
-  )
+  );
 }

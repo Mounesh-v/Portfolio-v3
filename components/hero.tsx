@@ -94,7 +94,7 @@ export function Hero() {
             >
               <motion.a
                 whileHover={{ y: -3 }}
-                href="https://github.com"
+                href="https://github.com/Mounesh-v"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground transition-colors"
@@ -103,7 +103,7 @@ export function Hero() {
               </motion.a>
               <motion.a
                 whileHover={{ y: -3 }}
-                href="mailto:mounesh@example.com"
+                href="mailto:mouneshv696@gmail.com"
                 className="text-muted-foreground hover:text-foreground transition-colors"
               >
                 <Mail size={28} />

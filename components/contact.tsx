@@ -28,7 +28,7 @@ export function Contact() {
     {
       icon: Github,
       label: 'GitHub',
-      url: 'https://github.com',
+      url: 'https://github.com/Mounesh-v',
       color: 'hover:text-blue-400',
     },
     {
@@ -40,7 +40,7 @@ export function Contact() {
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      url: 'https://linkedin.com',
+      url: 'https://www.linkedin.com/in/mounesh-v/',
       color: 'hover:text-blue-500',
     },
   ]
@@ -76,7 +76,7 @@ export function Contact() {
               >
                 <a href="mailto:mounesh@example.com" className="flex items-center gap-2">
                   <Mail size={20} />
-                  mounesh@example.com
+                  mouneshv696@gmail.com
                 </a>
               </Button>
             </motion.div>
